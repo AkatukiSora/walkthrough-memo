@@ -2,7 +2,7 @@ module github.com/AkatukiSora/walkthrough-memo
 
 require github.com/rivo/tview v0.42.0
 
-go 1.24.11
+go 1.25.0
 
 require (
 	github.com/gdamore/encoding v1.0.1 // indirect
@@ -12,5 +12,5 @@ require (
 	github.com/rivo/uniseg v0.4.7 // indirect
 	golang.org/x/sys v0.29.0 // indirect
 	golang.org/x/term v0.28.0 // indirect
-	golang.org/x/text v0.21.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
